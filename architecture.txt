@@ -1,0 +1,12 @@
+*commons
+    *constants
+    *utils
+    *models
+    *services
+*screens
+        *screen_name
+            *controller
+            *provider
+            *view
+                *widgets
+                *view_file
