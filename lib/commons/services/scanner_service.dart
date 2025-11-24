@@ -2,6 +2,7 @@ import 'dart:io';
 import 'dart:convert';
 import 'package:image_picker/image_picker.dart';
 import 'package:http/http.dart' as http;
+import 'package:mcq_scanner_app/commons/constants/constants.dart';
 import '../models/scan_models.dart';
 
 class ScannerService {
@@ -9,7 +10,7 @@ class ScannerService {
 
   // TODO: Change this to your server IP for physical device testing
   // Example: 'http://192.168.1.100:8000'
-  static const String baseUrl = 'http://192.168.0.113:8000';
+  static const String baseUrl = Constants.baseUrl;
 
   Future<File?> pickImage(ImageSource source) async {
     final XFile? image = await _picker.pickImage(source: source);
